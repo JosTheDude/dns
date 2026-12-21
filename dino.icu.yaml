@@ -444,10 +444,6 @@ cr:
   ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
-cslide:
-  ttl: 600
-  type: CNAME
-  value: leecheeyong.github.io.
 cupertab: # zeyadhost@duck.com U0A7VPG9RD4
 - type: CNAME
   value: zeyadhost.github.io.
@@ -640,10 +636,6 @@ fokus: # https://github.com/leecheeyong/fokus
   ttl: 600
   type: CNAME
   value: leecheeyong.github.io.
-foodshuffle: #scrapyard seattle team foodshuffle project
-- ttl: 600
-  type: A
-  value: 161.35.238.105
 fr: #dwait.pandhi@gmail.com Dwait Pandhi
 - ttl: 600
   type: A
@@ -995,10 +987,6 @@ lookout-stage: # anson@hackclub.com
   ttl: 600
   type: A
   value: 96.9.228.153
-low-ping: # roblox low ping finder site thingy; by https://github.com/lem6ns
-  ttl: 600
-  type: CNAME
-  value: lem6ns.github.io.
 lyon:
   ttl: 600
   type: CNAME
@@ -1100,10 +1088,6 @@ motivation:
   ttl: 600
   type: CNAME
   value: maxwofford.github.io.
-mthlpbs:
-- ttl: 600
-  type: CNAME
-  value: mthlpbs.github.io.
 mutate: # Pookstir U095D212WC8
 - ttl: 600
   type: CNAME
@@ -1137,6 +1121,9 @@ nexora: # sabhya.aggarwal.18.6@gmail.com U0A9K5RT3HS
 - ttl: 600
   type: CNAME
   value: orchard.sabhya.me.
+nezu: # U059VC0UDEU
+- type: A
+  value: 216.198.79.1
 nic-67: # Nic-67 root-67@lavache.com
   ttl: 600
   type: A
@@ -1149,10 +1136,6 @@ niilas: # Niilas - repo: https://github.com/niilasoika/niilas.dino.icu
   ttl: 600
   type: CNAME
   value: niilasoika.github.io.
-nimit: #https://github.com/NimitVijayvargee/nimitvijayvargee.github.io/
-  ttl: 600
-  type: CNAME
-  value: nimitvijayvargee.github.io.
 nobenexora: # @noben_nobi | U0BK4TLEGSD
 - type: CNAME
   value: cname.vercel-dns.com.
@@ -1163,10 +1146,6 @@ node:
 noomo: # robin17.brams@outlook.com U0BQF6EGX0V
 - type: CNAME
   value: cname.vercel-dns.com.
-normie: # normie
-  ttl: 600
-  type: CNAME
-  value: normie.cc.
 null: # helioleles@comcast.net Helio Leles (OCI Instance)
 - ttl: 600
   type: A
@@ -1347,7 +1326,7 @@ ritam: # ritam.misra.rm@gmail.com
   value: capewerd.hackclub.app.
 rnabil: # rnabilaltamis14@gmail.com
 - type: AAAA
-  value: 2402:8780:1073:9f50:428d:5cff:fe16:d25b
+  value: 2402:8780:1073:5320:428d:5cff:fe16:d25b
 robonexus: # atharvam682@gmail.com
 - type: A
   value: 216.198.79.1
@@ -1409,10 +1388,6 @@ sammugames: # singhalshamaksh@gmail.com — https://github.com/sammugames/sammu_
 - ttl: 600
   type: CNAME
   value: sammugames.dpdns.org.
-saturnyx: # https://github.com/saturnyx/saturnyx.github.io
-  ttl: 600
-  type: CNAME
-  value: saturnyx.github.io.
 sayhan: # portfolio and other apps?
 - ttl: 600
   type: CNAME
@@ -1635,6 +1610,9 @@ my.ts-derp: # darrenwjlau@gmail.com
 tty: # cloudglides@proton.me U0A2EKA9FAL
 - type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+ttytrivia: # Gauthamkrishnaprad2@gmail.com
+- type: CNAME
+  value: trivia.hackclub.com.
 kedvdv.tumblr: # keithalexandrete@gmail.com
 - type: A
   value: 66.6.44.4
@@ -1779,38 +1757,13 @@ www: # mahad@hackclub.com (redirect to bare domain)
   type: CNAME
   value: xdonryt4em6uudcgsggr2va2.b.selfhosted.hackclub.com.
 xdvd: # U0A255XDA9H
-- type: ALIAS
-  value: codeberg.page.
-  octodns:
-    lenient: true
-- type: MX
+- type: NS
   values:
-  - exchange: mail.protonmail.ch.
-    preference: 10
-  - exchange: mailsec.protonmail.ch.
-    preference: 20
-- type: TXT
-  values:
-  - protonmail-verification=dc267fc68edba6aee36cb91b84f4722fade1c6c0
-  - v=spf1 include:_spf.protonmail.ch ~all
-_dmarc.xdvd: # U0A255XDA9H
-- type: TXT
-  value: "v=DMARC1\\; p=quarantine"
-protonmail._domainkey.xdvd: # U0A255XDA9H
+  - fns1.42.pl.
+  - fns2.42.pl.
+xmas: # jacob.navaratne@outlook.com // @macaroni // U0AEYDUCLKF
 - type: CNAME
-  value: protonmail.domainkey.dporjt5r46jrht7c6eckgsrfhmsng3en7g7iah4annqhtpdorjppq.domains.proton.ch.
-protonmail2._domainkey.xdvd: # U0A255XDA9H
-- type: CNAME
-  value: protonmail2.domainkey.dporjt5r46jrht7c6eckgsrfhmsng3en7g7iah4annqhtpdorjppq.domains.proton.ch.
-protonmail3._domainkey.xdvd: # U0A255XDA9H
-- type: CNAME
-  value: protonmail3.domainkey.dporjt5r46jrht7c6eckgsrfhmsng3en7g7iah4annqhtpdorjppq.domains.proton.ch.
-_git-pages-forge-allowlist.xdvd: # U0A255XDA9H
-- type: TXT
-  value: "https://codeberg.org/xdvd/pages.git"
-_git-pages-repository.xdvd: # U0A255XDA9H
-- type: TXT
-  value: "https://codeberg.org/xdvd/pages.git"
+  value: orchard.willkitch.me.
 yahri-staging: # anson@hackclub.com
 - ttl: 600
   type: A
