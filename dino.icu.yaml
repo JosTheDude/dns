@@ -599,6 +599,9 @@ fanout: # Eternal on slack (Slack ID: U09H9PLB6E7)
   ttl: 600
   type: CNAME
   value: eofreternal.github.io.
+feast: # U0C2LMKAT0D
+- type: CNAME
+  value: chazlynnlove.github.io.
 featuretracker:
   ttl: 600
   type: CNAME
@@ -870,6 +873,12 @@ kedvdv: # keithalexandrete@gmail.com
     preference: 20
 - type: TXT
   value: "v=spf1 include:spf.improvmx.com ~all"
+- type: A
+  values:
+  - 185.199.108.153
+  - 185.199.109.153
+  - 185.199.110.153
+  - 185.199.111.153
 _github-pages-challenge-kedvdv.kedvdv: # keithalexandrete@gmail.com
 - type: TXT
   value: 7577bab7dee3adf2e76e30da6c3431
@@ -899,22 +908,10 @@ _cf-custom-hostname.knockoff: # mail@ketrax.ovh
 - ttl: 600
   type: TXT
   value: 222225fa-6cfb-4e40-9cc9-23f1d83b8765
-krish: # @krishstwt
-  ttl: 600
-  type: NS
-  values:
-  - ns1.vercel-dns.com.
-  - ns2.vercel-dns.com.
 krishnan: # @krishnans2006
 - ttl: 600
   type: A
   value: 150.136.13.65
-krishstwt: # @krishstwt
-  ttl: 600
-  type: NS
-  values:
-  - ns1.vercel-dns.com.
-  - ns2.vercel-dns.com.
 kunal: # kunal
   ttl: 600
   type: NS
@@ -1249,6 +1246,9 @@ premier: # rushil@hackclub.com U020X4GCWSF
   ttl: 600
   type: CNAME
   value: mntrushmore.github.io.
+preview: # U059VC0UDEU
+- type: A
+  value: 216.198.79.1
 print:
   ttl: 600
   type: CNAME
@@ -1321,6 +1321,10 @@ richit: # bhatrichit0@gmail.com U0A3VK4GFRN - It is my calendly website. just fo
 - ttl: 600
   type: A
   value: 216.198.79.1
+rishitjain: # rj | rishitjain22@gmail.com U0CAVTL1N3W
+- ttl: 600
+  type: CNAME
+  value: rishit-jain-dev.github.io.
 ritam: # ritam.misra.rm@gmail.com
 - type: CNAME
   value: capewerd.hackclub.app.
@@ -1581,6 +1585,9 @@ throttleup: # Github: NoIwantyourcode slack: U0A269NG76F
   ttl: 600
   type: A
   value: 216.198.79.1
+tim: # bency.tim@gmail.com
+- type: CNAME
+  value: cname.vercel-dns.com.
 timetable: # devansh.awat@gmail.com https://github.com/Devansh-awat
 - ttl: 600
   type: A
